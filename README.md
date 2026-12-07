@@ -13,6 +13,7 @@ Swift counterparts of the [ub-mode](https://github.com/unclebob/ub-mode) discipl
 
 - Built by the experimental agent against briefs, never by hand (workspace `CLAUDE.md`). This repo is created empty on purpose.
 - Apple first-party dependencies only: the Swift toolchain, `apple/swift-syntax`, `apple/swift-argument-parser` and other `apple/*` packages. See `swift-agentic-engineering/research/experiments/metrics-spec.md`.
-- One pinned build scores every arm after the run.
+- One pinned build scores every arm after the run. The pin is a commit hash in this repo.
+- Code arrives only by **promotion**: built by the agent on an experiment branch, approved by the user, copied in verbatim with no operator edits, one commit per promotion naming the source branch and commit.
 
 `uml-viewer` and `uml-auto` are not mirrored: ADR 0001 defers them.
